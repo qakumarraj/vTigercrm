@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Vtiger Suite">
+
+  <listeners>
+    <listener class-name="com.expertview.vtigercrm.listeners.TestListener"/>
+    <listener class-name="com.expertview.vtigercrm.listeners.RetryTransformer"/>
+  </listeners>
+
+  <test name="Smoke">
+    <classes>
+      <class name="com.expertview.vtigercrm.tests.LoginTest"/>
+      <class name="com.expertview.vtigercrm.tests.LeadTest"/>
+      <class name="com.expertview.vtigercrm.tests.LeadNegativeTest"/>
+      <class name="com.expertview.vtigercrm.tests.LeadEditTest"/>
+    </classes>
+  </test>
+
+</suite>

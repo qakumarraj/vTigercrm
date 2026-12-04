@@ -1,0 +1,18 @@
+2026-11-17 11:30:57 INFO  [BaseTest] Browser launched: chrome
+2026-11-17 11:30:58 INFO  [BaseTest] Opened URL: http://localhost:8888/
+2026-11-17 11:31:00 INFO  [LoginPage] Typed secret value in: By.name: user_name
+2026-11-17 11:31:00 INFO  [LoginPage] Typed secret value in: By.name: user_password
+2026-11-17 11:31:02 INFO  [LoginPage] Clicked on: By.id: submitButton
+2026-11-17 11:31:23 INFO  [BaseTest] Browser closed
+2026-11-17 11:31:41 INFO  [BaseTest] Browser launched: chrome
+2026-11-17 11:31:42 INFO  [BaseTest] Opened URL: http://localhost:8888/
+2026-11-17 11:31:42 INFO  [LoginPage] Typed secret value in: By.name: user_name
+2026-11-17 11:31:42 INFO  [LoginPage] Typed secret value in: By.name: user_password
+2026-11-17 11:31:43 INFO  [LoginPage] Clicked on: By.id: submitButton
+2026-11-17 11:32:03 INFO  [BaseTest] Browser closed
+2026-11-17 11:32:51 INFO  [BaseTest] Browser launched: chrome
+2026-11-17 11:32:52 INFO  [BaseTest] Opened URL: http://localhost:8888/
+2026-11-17 11:32:52 INFO  [LoginPage] Typed secret value in: By.name: user_name
+2026-11-17 11:32:52 INFO  [LoginPage] Typed secret value in: By.name: user_password
+2026-11-17 11:32:52 INFO  [LoginPage] Clicked on: By.id: submitButton
+2026-11-17 11:32:57 INFO  [BaseTest] Browser closed
